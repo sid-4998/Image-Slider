@@ -1,0 +1,50 @@
+body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(to top right,black, gray
+    ,skyblue,pink,gold);
+}
+
+.window {
+    position: relative;
+    width: 50%;
+    height: 75%;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.5);
+}
+.container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+img {
+    width: 100%;
+}
+
+.btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: xx-large;
+    opacity: 0.5;
+    cursor: pointer;
+}
+
+.btn.next {
+  right: 1%;
+}
+
+.btn.prev {
+  left: 1%;
+}
+
+.btn:hover {
+    opacity: 1;
+}
